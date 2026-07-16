@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
- i'm anirudh <br> i'm currently learning programming<br> i'm studying in DYPIU PUNE for btech in cse<br> i'm learning web development currently as a side skill 
+ i'm anirudh <br> i'm currently learning programming<br> i'm studying in DYPIU PUNE for btech in C.S.E.<br> Web Development
 
 
 ## 🌐 Socials:
